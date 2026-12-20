@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="390" viewBox="0 0 1400 390" role="img" aria-labelledby="title desc">
+  <title id="title">ReSource — Recovering Resources. Creating Value.</title>
+  <desc id="desc">A wide olive and sage banner for the ReSource scrap collection and resource recovery project, with a circular leaf and recycling mark and abstract material shapes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F8FAF5"/><stop offset="1" stop-color="#EAF0E5"/></linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#87965F"/><stop offset="1" stop-color="#4D5B2F"/></linearGradient>
+  </defs>
+  <rect width="1400" height="390" rx="34" fill="url(#bg)"/>
+  <circle cx="220" cy="194" r="118" fill="#FFFFFF" stroke="#4D5B2F" stroke-width="9"/>
+  <path d="M145 177c9-48 45-78 91-78 26 0 49 9 66 26" fill="none" stroke="#4D5B2F" stroke-width="13" stroke-linecap="round"/>
+  <path d="M291 116l18 17-26 8" fill="none" stroke="#4D5B2F" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M294 211c-9 48-45 78-91 78-26 0-49-9-66-26" fill="none" stroke="#87965F" stroke-width="13" stroke-linecap="round"/>
+  <path d="M148 272l-18-17 26-8" fill="none" stroke="#87965F" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M218 236c-36-10-52-40-37-71 35 1 64 22 66 55-8 9-18 15-29 16z" fill="url(#green)"/>
+  <path d="M195 177c14 20 28 38 52 54" fill="none" stroke="#F8FAF5" stroke-width="5" stroke-linecap="round"/>
+  <text x="410" y="177" font-family="Georgia, 'Times New Roman', serif" font-size="106" font-weight="700" fill="#354121">ReSource</text>
+  <text x="418" y="228" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="5" fill="#68764A">RECOVERING RESOURCES. CREATING VALUE.</text>
+  <text x="420" y="282" font-family="Arial, Helvetica, sans-serif" font-size="23" fill="#59614F">A web-based scrap collection &amp; resource recovery management system</text>
+  <g opacity="0.75">
+    <rect x="1078" y="68" width="96" height="96" rx="16" fill="#FFFFFF" stroke="#C8D2BC" stroke-width="3"/>
+    <path d="M1101 98h50v35h-50zM1110 90h33v8h-33z" fill="#C18A55" stroke="#8C633F" stroke-width="3"/>
+    <rect x="1194" y="116" width="74" height="126" rx="20" fill="#D9E7EA" stroke="#7A9CA4" stroke-width="4"/>
+    <path d="M1214 106h34v13h-34z" fill="#7A9CA4"/>
+    <path d="M1301 84l43 43-43 43-43-43z" fill="#D8DFD0" stroke="#87965F" stroke-width="4"/>
+  </g>
+  <path d="M1030 290c65-38 123-36 178 0" fill="none" stroke="#AAB68E" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 15"/>
+</svg>

@@ -1,0 +1,297 @@
+/*
+    ReSource - Assignment 2, Question 1
+    Registration Number: S3F23UBSCS023 | Roll Number: 023
+    Roll-number colour: Olive #4D5B2F (last digit = 3)
+    Partner shade: Pale sage #EAF0E5
+*/
+
+/* General page background, font family and readable body text */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #EAF0E5;
+    color: #30372C;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* GROUPED SELECTOR 1: all main headings share the same font treatment */
+h1,
+h2,
+h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #4D5B2F;
+    line-height: 1.25;
+}
+
+/* Header and project identity */
+.site-header {
+    padding: 38px 20px 30px;
+    text-align: center;
+    background-color: #F8FAF5;
+    border-bottom: 4px solid #4D5B2F;
+}
+
+.header-content {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+
+.site-header .eyebrow {
+    margin: 0 0 8px;
+    color: #68764A;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.site-header h1 {
+    margin: 0;
+    color: #4D5B2F;
+    font-size: 46px;
+    letter-spacing: 1px;
+}
+
+.site-header h2 {
+    margin: 8px 0 0;
+    color: #68764A;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    font-weight: normal;
+}
+
+/* DESCENDANT SELECTORS 1: list and list items inside the navigation */
+.site-nav {
+    background-color: #4D5B2F;
+}
+
+.site-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 10px 18px;
+    list-style: none;
+}
+
+.site-nav li {
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation link text and border treatment are combined in the same rule set. */
+.site-nav a:link,
+.site-nav a:visited {
+    display: block;
+    padding: 9px 16px;
+    border: 1px solid #AAB68E;
+    border-radius: 5px;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+    text-decoration: none;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.site-nav a:hover,
+.site-nav a:focus {
+    background-color: #EAF0E5;
+    border-color: #EAF0E5;
+    color: #4D5B2F;
+    text-decoration: underline;
+}
+
+.site-nav a:active {
+    background-color: #D5DFC9;
+    border-color: #D5DFC9;
+    color: #30372C;
+}
+
+
+/* Clearly identify the current page in the shared navigation. */
+.site-nav a[aria-current="page"] {
+    background-color: #EAF0E5;
+    border-color: #EAF0E5;
+    color: #4D5B2F;
+}
+
+/* Main content area */
+main {
+    width: 92%;
+    max-width: 1080px;
+    margin: 32px auto;
+}
+
+/* GROUPED SELECTOR 2: both content panels share spacing and rounded corners */
+.intro-panel,
+.rates-panel {
+    margin-bottom: 26px;
+    padding: 28px 32px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+}
+
+.intro-panel {
+    border-left: 6px solid #4D5B2F;
+}
+
+.intro-panel h2,
+.rates-panel h2 {
+    margin-top: 5px;
+    margin-bottom: 12px;
+    font-size: 28px;
+}
+
+.section-label {
+    margin: 0;
+    color: #78875A;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+/* DESCENDANT SELECTORS 2: paragraph and link styling inside main content */
+main p {
+    max-width: 850px;
+    text-align: left;
+}
+
+main .text-link:link,
+main .text-link:visited {
+    color: #4D5B2F;
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+main .text-link:hover,
+main .text-link:focus {
+    color: #87965F;
+    text-decoration: none;
+}
+
+/* Notice box: a second clearly visible bordered element */
+.section-note {
+    margin: 12px 0 22px;
+    padding: 12px 16px;
+    border-left: 4px solid #87965F;
+    background-color: #F1F5EC;
+    color: #48513D;
+}
+
+/* Table border, spacing and text alignment */
+table {
+    width: 100%;
+    margin: 18px 0;
+    border: 2px solid #4D5B2F;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+}
+
+table caption {
+    padding: 10px;
+    color: #4D5B2F;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 19px;
+    font-weight: bold;
+    text-align: left;
+}
+
+/* GROUPED SELECTOR 3: table headings and cells share padding and alignment */
+th,
+td {
+    padding: 13px 16px;
+    border-bottom: 1px solid #D8DFD0;
+    text-align: left;
+}
+
+thead th {
+    background-color: #4D5B2F;
+    color: #FFFFFF;
+    font-size: 14px;
+    letter-spacing: 0.3px;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #F5F7F2;
+}
+
+tbody td:last-child,
+tfoot td {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+tfoot th,
+tfoot td {
+    background-color: #EEF2E8;
+    font-weight: bold;
+}
+
+tfoot .total-row th,
+tfoot .total-row td {
+    border-top: 2px solid #4D5B2F;
+    background-color: #E2EAD9;
+    color: #354121;
+}
+
+.price-disclaimer {
+    margin-top: 18px;
+    padding: 12px 15px;
+    border: 1px solid #C8D2BC;
+    border-radius: 5px;
+    background-color: #F8FAF5;
+    color: #59614F;
+    font-size: 14px;
+}
+
+/* Footer */
+.site-footer {
+    padding: 22px 18px;
+    background-color: #354121;
+    color: #F8FAF5;
+    text-align: center;
+}
+
+.site-footer p {
+    margin: 5px 0;
+    font-size: 13px;
+}
+
+.site-footer .footer-tagline {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.site-footer .footer-tagline span {
+    color: #C5D1AE;
+}
+
+/* Keep the page readable on smaller screens */
+@media (max-width: 650px) {
+    .site-header h1 {
+        font-size: 36px;
+    }
+
+    .intro-panel,
+    .rates-panel {
+        padding: 22px 18px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th,
+    td {
+        padding: 9px 8px;
+    }
+}

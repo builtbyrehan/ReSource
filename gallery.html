@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<!--
+    Registration Number: S3F23UBSCS023
+    Roll Number: 023
+    Project Name: ReSource
+    Course: Web Programming (CASE-2163)
+    Assignment 2 - Question 3
+-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReSource | Recycling Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gallery.css">
+</head>
+<body class="gallery-page">
+
+    <header class="site-header">
+        <div class="header-content">
+            <p class="eyebrow">SCRAP COLLECTION &amp; RESOURCE RECOVERY</p>
+            <h1>ReSource</h1>
+            <h2>Recovering Resources. Creating Value.</h2>
+        </div>
+    </header>
+
+    <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Materials &amp; Services</a></li>
+            <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+            <li><a href="project_form.html">Book Pickup</a></li>
+            <li><a href="quote.php">Get Quotation</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="gallery-intro">
+            <p class="section-label">SEE WHAT CAN BE RECOVERED</p>
+            <h2>Recycling Materials Gallery</h2>
+            <p>
+                Every recyclable item has value when it is sorted and collected
+                responsibly. Explore the six material categories accepted by
+                ReSource and check their sample rates per kilogram.
+            </p>
+            <p class="gallery-note">
+                These illustrations were created especially for this project.
+                Hover over a material card to see its image frame and caption
+                respond together.
+            </p>
+        </section>
+
+        <section class="gallery-section" aria-labelledby="gallery-heading">
+            <div class="gallery-heading">
+                <div>
+                    <p class="section-label">THE RE-SOURCE COLLECTION</p>
+                    <h2 id="gallery-heading">Materials We Collect</h2>
+                </div>
+                <p class="gallery-count">06 MATERIAL CATEGORIES</p>
+            </div>
+
+            <div class="gallery-grid">
+                <figure class="gallery-card">
+                    <div class="image-frame">
+                        <img class="gallery-image" src="gallery-images/newspaper.svg" alt="Illustration of folded newspapers ready for paper recycling" width="900" height="560">
+                    </div>
+                    <figcaption class="gallery-caption">
+                        <span class="gallery-category">PAPER RECYCLING</span>
+                        <h3>Newspaper</h3>
+                        <p>Clean, dry newspapers can be sorted and sent for paper recovery.</p>
+                        <p class="gallery-rate"><strong>Rs. 40</strong> <span>/ kg</span></p>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <div class="image-frame">
+                        <img class="gallery-image" src="gallery-images/cardboard.svg" alt="Illustration of a recyclable cardboard shipping box" width="900" height="560">
+                    </div>
+                    <figcaption class="gallery-caption">
+                        <span class="gallery-category">PAPER RECYCLING</span>
+                        <h3>Cardboard</h3>
+                        <p>Flattened packaging boxes help recover reusable paper fibres.</p>
+                        <p class="gallery-rate"><strong>Rs. 30</strong> <span>/ kg</span></p>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <div class="image-frame">
+                        <img class="gallery-image" src="gallery-images/plastic-bottles.svg" alt="Illustration of empty plastic bottles for recycling" width="900" height="560">
+                    </div>
+                    <figcaption class="gallery-caption">
+                        <span class="gallery-category">PLASTIC RECYCLING</span>
+                        <h3>Plastic Bottles</h3>
+                        <p>Empty household bottles are collected for sorting and recycling.</p>
+                        <p class="gallery-rate"><strong>Rs. 80</strong> <span>/ kg</span></p>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <div class="image-frame">
+                        <img class="gallery-image" src="gallery-images/iron.svg" alt="Illustration of iron bolts, nuts and metal pipe scrap" width="900" height="560">
+                    </div>
+                    <figcaption class="gallery-caption">
+                        <span class="gallery-category">METAL RECOVERY</span>
+                        <h3>Iron</h3>
+                        <p>Suitable iron pieces and metal offcuts can be collected separately.</p>
+                        <p class="gallery-rate"><strong>Rs. 100</strong> <span>/ kg</span></p>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <div class="image-frame">
+                        <img class="gallery-image" src="gallery-images/aluminium.svg" alt="Illustration of silver aluminium cans with pull tabs" width="900" height="560">
+                    </div>
+                    <figcaption class="gallery-caption">
+                        <span class="gallery-category">METAL RECOVERY</span>
+                        <h3>Aluminium</h3>
+                        <p>Clean aluminium cans and accepted household pieces can be reused.</p>
+                        <p class="gallery-rate"><strong>Rs. 350</strong> <span>/ kg</span></p>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <div class="image-frame">
+                        <img class="gallery-image" src="gallery-images/copper.svg" alt="Illustration of neatly coiled copper wire scrap" width="900" height="560">
+                    </div>
+                    <figcaption class="gallery-caption">
+                        <span class="gallery-category">VALUABLE METALS</span>
+                        <h3>Copper</h3>
+                        <p>Keep copper wire and other copper scrap separate from mixed materials.</p>
+                        <p class="gallery-rate"><strong>Rs. 1,800</strong> <span>/ kg</span></p>
+                    </figcaption>
+                </figure>
+            </div>
+
+            <p class="rate-disclaimer">
+                <strong>Rate note:</strong> These are the same illustrative sample rates
+                used in the ReSource Assignment 1 price list. Actual market rates may vary.
+            </p>
+        </section>
+
+        <section class="gallery-callout">
+            <div>
+                <p class="section-label">HAVE RECYCLABLE MATERIAL?</p>
+                <h2>Book a Doorstep Collection</h2>
+                <p>Choose your materials and send a pickup request to ReSource.</p>
+            </div>
+            <a class="gallery-button" href="project_form.html">Book a Pickup &rarr;</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-tagline">Waste <span>&rarr;</span> Resources <span>&rarr;</span> Value</p>
+        <p>&copy; 2026 ReSource. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

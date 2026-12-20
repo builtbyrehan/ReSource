@@ -1,0 +1,245 @@
+/*
+    ReSource - Assignment 2, Question 2
+    Registration Number: S3F23UBSCS023 | Roll Number: 023
+    Centred container width: 800 + (last digit 3 x 20) = 860px.
+    Last digit 3 is odd: place "New Arrival" on the LAST card.
+*/
+
+/* The navigation remains visible at the top while the visitor scrolls. */
+.services-page .site-nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* The required desktop container is 860px wide and centred. */
+.services-page main {
+    width: 860px;
+    max-width: calc(100% - 32px);
+    margin: 30px auto 38px;
+}
+
+.services-intro,
+.materials-section,
+.pickup-callout {
+    margin-bottom: 25px;
+    padding: 26px 30px;
+    border: 1px solid #D8DFD0;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+}
+
+.services-intro h2,
+.section-heading h2,
+.pickup-callout h2 {
+    margin: 5px 0 10px;
+    color: #4D5B2F;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.services-intro p,
+.section-heading p,
+.pickup-callout p {
+    color: #4A5142;
+}
+
+.services-note {
+    margin: 18px 0 0;
+    padding: 11px 14px;
+    border-left: 4px solid #87965F;
+    background-color: #F1F5EC;
+    font-size: 14px;
+}
+
+.section-heading {
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    margin-bottom: 5px;
+}
+
+.section-heading p {
+    margin-top: 0;
+    font-size: 14px;
+}
+
+/* Each card is floated into a three-column row. */
+.card-grid {
+    width: 100%;
+}
+
+.material-card {
+    position: relative; /* Relative parent for the absolutely positioned badge. */
+    float: left;
+    width: 31%;
+    min-height: 265px;
+    margin: 0 3.5% 24px 0;
+    padding: 22px 18px 18px;
+    border: 1px solid #D6DDCC;
+    border-top: 4px solid #4D5B2F;
+    border-radius: 8px;
+    background-color: #FAFBF8;
+    box-shadow: 0 3px 10px rgba(53, 65, 33, 0.07);
+}
+
+/* Remove the right margin from the third card in each row. */
+.material-card:nth-child(3n) {
+    margin-right: 0;
+}
+
+/* Clear the floated cards so the next section and footer stay below them. */
+.card-grid::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.material-symbol {
+    display: inline-block;
+    width: 42px;
+    height: 42px;
+    margin-bottom: 10px;
+    border-radius: 50%;
+    background-color: #EAF0E5;
+    color: #4D5B2F;
+    font-size: 25px;
+    line-height: 42px;
+    text-align: center;
+}
+
+.material-category {
+    margin: 0 0 4px;
+    color: #78875A;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.material-card h3 {
+    margin: 0 0 9px;
+    color: #354121;
+    font-size: 19px;
+}
+
+.material-description {
+    min-height: 68px;
+    margin: 0 0 13px;
+    color: #59614F;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.material-rate {
+    margin: 0;
+    padding-top: 10px;
+    border-top: 1px solid #E0E6D9;
+    color: #4D5B2F;
+}
+
+.material-rate strong {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 22px;
+}
+
+.material-rate span {
+    color: #68715E;
+    font-size: 12px;
+}
+
+/* Absolute child badge is anchored to the relatively positioned final card. */
+.card-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding: 5px 9px;
+    border: 1px solid #87965F;
+    border-radius: 3px;
+    background-color: #EAF0E5;
+    color: #354121;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+}
+
+.pickup-callout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 0;
+    border-left: 5px solid #4D5B2F;
+}
+
+.pickup-callout h2 {
+    margin-bottom: 4px;
+}
+
+.pickup-callout p:last-child {
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+.pickup-button {
+    display: inline-block;
+    flex-shrink: 0;
+    padding: 11px 16px;
+    border: 1px solid #4D5B2F;
+    border-radius: 5px;
+    background-color: #4D5B2F;
+    color: #FFFFFF;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.pickup-button:hover,
+.pickup-button:focus {
+    background-color: #EAF0E5;
+    color: #4D5B2F;
+    text-decoration: underline;
+}
+
+/* Narrow screens: use two columns, then one column on very small screens. */
+@media (max-width: 760px) {
+    .material-card {
+        width: 48%;
+        margin-right: 4%;
+    }
+
+    .material-card:nth-child(3n) {
+        margin-right: 4%;
+    }
+
+    .material-card:nth-child(2n) {
+        margin-right: 0;
+    }
+}
+
+@media (max-width: 520px) {
+    .services-intro,
+    .materials-section,
+    .pickup-callout {
+        padding: 21px 17px;
+    }
+
+    .material-card,
+    .material-card:nth-child(2n),
+    .material-card:nth-child(3n) {
+        float: none;
+        width: 100%;
+        min-height: 0;
+        margin: 0 0 17px;
+    }
+
+    .material-description {
+        min-height: 0;
+    }
+
+    .pickup-callout {
+        display: block;
+    }
+
+    .pickup-button {
+        margin-top: 14px;
+    }
+}

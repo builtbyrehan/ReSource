@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<title id="title">Iron scrap pieces</title><desc id="desc">Illustration of heavy iron bolts, nuts and a short metal pipe prepared for recycling.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eef0f0"/><stop offset="1" stop-color="#d3dadd"/></linearGradient><linearGradient id="steel" x2="1" y2="1"><stop stop-color="#f5f7f7"/><stop offset=".35" stop-color="#89959b"/><stop offset=".65" stop-color="#d9dfe1"/><stop offset="1" stop-color="#65737a"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="15" stdDeviation="13" flood-color="#39474e" flood-opacity=".22"/></filter></defs>
+<rect width="900" height="560" rx="34" fill="url(#bg)"/><circle cx="755" cy="95" r="105" fill="#fff" opacity=".3"/><circle cx="140" cy="455" r="95" fill="#fff" opacity=".22"/>
+<g filter="url(#shadow)">
+ <g transform="translate(200 170) rotate(-20)"><rect x="-20" y="25" width="360" height="92" rx="24" fill="url(#steel)" stroke="#56656c" stroke-width="7"/><path d="M5 37 V104 M28 30 V111 M52 30 V111 M76 30 V111 M100 30 V111 M124 30 V111 M148 30 V111 M172 30 V111 M196 30 V111 M220 30 V111 M244 30 V111 M268 30 V111 M292 30 V111" stroke="#5c6a70" stroke-width="6" opacity=".55"/><polygon points="320,5 365,30 365,110 320,135" fill="#6e7a80" stroke="#48565d" stroke-width="7"/><circle cx="342" cy="70" r="19" fill="#c7d0d3"/></g>
+ <g transform="translate(515 265) rotate(17)"><path d="M0 0 L60 -38 L128 0 L128 85 L60 124 L0 85 Z" fill="url(#steel)" stroke="#56656c" stroke-width="7"/><path d="M36 20 L60 6 L92 25 L92 62 L60 80 L36 62 Z" fill="#68777e" stroke="#45545b" stroke-width="6"/></g>
+ <g transform="translate(305 345) rotate(13)"><rect x="-15" y="0" width="285" height="65" rx="28" fill="url(#steel)" stroke="#56656c" stroke-width="7"/><path d="M15 10 V55 M42 7 V58 M69 7 V58 M96 7 V58 M123 7 V58 M150 7 V58 M177 7 V58 M204 7 V58 M231 7 V58" stroke="#5c6a70" stroke-width="5" opacity=".5"/></g>
+</g>
+<text x="58" y="78" font-family="Arial,sans-serif" font-size="19" font-weight="700" fill="#53646b" letter-spacing="4">METAL RECOVERY</text>
+</svg>
