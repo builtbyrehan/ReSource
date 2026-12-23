@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <!--
     Name: Muhammad Rehan
@@ -6,173 +5,147 @@
     Roll Number: 023
     Project Name: ReSource
     Course: Web Programming (CASE-2163)
-    Assignment 1 - Question 2
+    Assignment 2 - Continued project form styling
 -->
-
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ReSource | Book Pickup</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>ReSource</h1>
-        <h2>Recovering Resources. Creating Value.</h2>
+    <header class="site-header">
+        <div class="header-content">
+            <p class="eyebrow">SCRAP COLLECTION &amp; RESOURCE RECOVERY</p>
+            <h1>ReSource</h1>
+            <h2>Recovering Resources. Creating Value.</h2>
+        </div>
     </header>
 
-    <nav>
+    <nav class="site-nav" aria-label="Main navigation">
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="index.html#scrap-rates">Scrap Rates</a></li>
             <li><a href="services.html">Materials &amp; Services</a></li>
             <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="project_form.html">Book Pickup</a></li>
+            <li><a href="project_form.html" aria-current="page">Book Pickup</a></li>
             <li><a href="quote.php">Get Quotation</a></li>
         </ul>
     </nav>
 
-    <hr>
-
     <main>
-
-        <h2>Book a Scrap Pickup</h2>
-
-        <p>
-            Complete the following form to request doorstep
-            collection of your recyclable household materials.
-        </p>
-
-        <form action="pickup_result.php" method="POST">
-
-            <fieldset>
-
-                <legend>Customer Information</legend>
-
-                <p>
-                    <label for="customer_name">Full Name:</label>
-                    <input type="text" id="customer_name"
-                           name="customer_name" required>
-                </p>
-
-                <p>
-                    <label for="email">Email Address:</label>
-                    <input type="email" id="email"
-                           name="email" required>
-                </p>
-
-                <p>
-                    <label for="pickup_address">Pickup Address:</label>
-                    <br>
-                    <textarea id="pickup_address"
-                              name="pickup_address"
-                              rows="4" cols="40" required></textarea>
-                </p>
-
-            </fieldset>
-
-            <fieldset>
-
-                <legend>Scrap Information</legend>
-
-                <p>
-                    <label for="primary_material">
-                        Primary Scrap Material:
-                    </label>
-
-                    <select id="primary_material"
-                            name="primary_material" required>
-
-                        <option value="">Select Material</option>
-                        <option value="Aluminium">Aluminium</option>
-                        <option value="Cardboard">Cardboard</option>
-                        <option value="Copper">Copper</option>
-                        <option value="Iron">Iron</option>
-                        <option value="Newspaper">Newspaper</option>
-                        <option value="Plastic Bottles">Plastic Bottles</option>
-
-                    </select>
-                </p>
-
-                <p>Select all available scrap materials:</p>
-
-                <input type="checkbox" id="aluminium"
-                       name="materials[]" value="Aluminium">
-                <label for="aluminium">Aluminium</label>
-                <br>
-
-                <input type="checkbox" id="cardboard"
-                       name="materials[]" value="Cardboard">
-                <label for="cardboard">Cardboard</label>
-                <br>
-
-                <input type="checkbox" id="copper"
-                       name="materials[]" value="Copper">
-                <label for="copper">Copper</label>
-                <br>
-
-                <input type="checkbox" id="iron"
-                       name="materials[]" value="Iron">
-                <label for="iron">Iron</label>
-                <br>
-
-                <input type="checkbox" id="newspaper"
-                       name="materials[]" value="Newspaper">
-                <label for="newspaper">Newspaper</label>
-                <br>
-
-                <input type="checkbox" id="plastic"
-                       name="materials[]" value="Plastic Bottles">
-                <label for="plastic">Plastic Bottles</label>
-
-            </fieldset>
-
-            <fieldset>
-
-                <legend>Pickup Preferences</legend>
-
-                <p>Preferred Pickup Time:</p>
-
-                <input type="radio" id="morning"
-                       name="pickup_time" value="Morning" required>
-                <label for="morning">Morning</label>
-                <br>
-
-                <input type="radio" id="afternoon"
-                       name="pickup_time" value="Afternoon">
-                <label for="afternoon">Afternoon</label>
-                <br>
-
-                <input type="radio" id="evening"
-                       name="pickup_time" value="Evening">
-                <label for="evening">Evening</label>
-
-            </fieldset>
-
-            <input type="hidden" name="roll_number" value="023">
-
-            <p>
-                <input type="submit" name="submit"
-                       value="Request Pickup">
-
-                <input type="reset" name="reset"
-                       value="Reset Form">
+        <section class="form-panel">
+            <p class="section-label">SCHEDULE A COLLECTION</p>
+            <h2>Book a Scrap Pickup</h2>
+            <p class="form-intro">
+                Complete the form to request doorstep collection of your recyclable
+                household materials. Choose your primary material, list everything
+                you would like collected, and select a convenient pickup time.
             </p>
 
-        </form>
+            <form class="pickup-form" action="pickup_result.php" method="POST">
+                <fieldset>
+                    <legend>Customer Information</legend>
 
+                    <div class="form-field">
+                        <label for="customer_name">Full Name</label>
+                        <input type="text" id="customer_name" name="customer_name"
+                               autocomplete="name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email"
+                               autocomplete="email" placeholder="name@example.com" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="pickup_address">Pickup Address</label>
+                        <textarea id="pickup_address" name="pickup_address"
+                                  rows="4" placeholder="Enter your complete pickup address" required></textarea>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Scrap Information</legend>
+
+                    <div class="form-field">
+                        <label for="primary_material">Primary Scrap Material</label>
+                        <select id="primary_material" name="primary_material" required>
+                            <option value="">Select Material</option>
+                            <option value="Aluminium">Aluminium</option>
+                            <option value="Cardboard">Cardboard</option>
+                            <option value="Copper">Copper</option>
+                            <option value="Iron">Iron</option>
+                            <option value="Newspaper">Newspaper</option>
+                            <option value="Plastic Bottles">Plastic Bottles</option>
+                        </select>
+                    </div>
+
+                    <p class="choice-heading">Select all available scrap materials:</p>
+                    <div class="choice-list">
+                        <label class="choice-item" for="aluminium">
+                            <input type="checkbox" id="aluminium" name="materials[]" value="Aluminium">
+                            Aluminium
+                        </label>
+                        <label class="choice-item" for="cardboard">
+                            <input type="checkbox" id="cardboard" name="materials[]" value="Cardboard">
+                            Cardboard
+                        </label>
+                        <label class="choice-item" for="copper">
+                            <input type="checkbox" id="copper" name="materials[]" value="Copper">
+                            Copper
+                        </label>
+                        <label class="choice-item" for="iron">
+                            <input type="checkbox" id="iron" name="materials[]" value="Iron">
+                            Iron
+                        </label>
+                        <label class="choice-item" for="newspaper">
+                            <input type="checkbox" id="newspaper" name="materials[]" value="Newspaper">
+                            Newspaper
+                        </label>
+                        <label class="choice-item" for="plastic">
+                            <input type="checkbox" id="plastic" name="materials[]" value="Plastic Bottles">
+                            Plastic Bottles
+                        </label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Pickup Preferences</legend>
+                    <p class="choice-heading">Preferred Pickup Time:</p>
+                    <div class="choice-list choice-list--horizontal">
+                        <label class="choice-item" for="morning">
+                            <input type="radio" id="morning" name="pickup_time" value="Morning" required>
+                            Morning
+                        </label>
+                        <label class="choice-item" for="afternoon">
+                            <input type="radio" id="afternoon" name="pickup_time" value="Afternoon">
+                            Afternoon
+                        </label>
+                        <label class="choice-item" for="evening">
+                            <input type="radio" id="evening" name="pickup_time" value="Evening">
+                            Evening
+                        </label>
+                    </div>
+                </fieldset>
+
+                <input type="hidden" name="roll_number" value="023">
+
+                <div class="form-actions">
+                    <input type="submit" name="submit" value="Request Pickup">
+                    <input type="reset" name="reset" value="Reset Form">
+                </div>
+            </form>
+        </section>
     </main>
 
-    <hr>
-
-    <footer>
-        <p>Waste &rarr; Resources &rarr; Value</p>
+    <footer class="site-footer">
+        <p class="footer-tagline">Waste <span>&rarr;</span> Resources <span>&rarr;</span> Value</p>
         <p>&copy; 2026 ReSource. All rights reserved.</p>
     </footer>
 
 </body>
-
 </html>
